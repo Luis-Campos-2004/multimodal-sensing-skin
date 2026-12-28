@@ -1,0 +1,7 @@
+piece,angle_deg,file,ref_file,original_name
+L,0,L_000deg.jpg,L_ref.jpg,L_0º.jpg
+L,60,L_060deg.jpg,L_ref.jpg,L_60º.jpg
+L,120,L_120deg.jpg,L_ref.jpg,L_120º.jpg
+L,180,L_180deg.jpg,L_ref.jpg,L_180º.jpg
+L,240,L_240deg.jpg,L_ref.jpg,L_240º.jpg
+L,300,L_300deg.jpg,L_ref.jpg,L_300º.jpg

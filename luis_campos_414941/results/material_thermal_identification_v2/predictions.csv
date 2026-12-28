@@ -1,0 +1,217 @@
+stem,round,true,pred,features,model,n_classes
+metal_skin40C_r1,1,metal,metal,A colour: L_end + db_end,nearest centroid,4
+glass_skin40C_r1,1,glass,glass,A colour: L_end + db_end,nearest centroid,4
+wood_skin40C_r1,1,wood,wood,A colour: L_end + db_end,nearest centroid,4
+silicone_skin40C_r1,1,silicone,glass,A colour: L_end + db_end,nearest centroid,4
+glass_skin40C_r2,2,glass,glass,A colour: L_end + db_end,nearest centroid,4
+wood_skin40C_r2,2,wood,wood,A colour: L_end + db_end,nearest centroid,4
+silicone_skin40C_r2,2,silicone,glass,A colour: L_end + db_end,nearest centroid,4
+metal_skin40C_r2,2,metal,metal,A colour: L_end + db_end,nearest centroid,4
+wood_skin40C_r3,3,wood,wood,A colour: L_end + db_end,nearest centroid,4
+silicone_skin40C_r3,3,silicone,silicone,A colour: L_end + db_end,nearest centroid,4
+metal_skin40C_r3,3,metal,metal,A colour: L_end + db_end,nearest centroid,4
+glass_skin40C_r3,3,glass,silicone,A colour: L_end + db_end,nearest centroid,4
+silicone_skin40C_r4,4,silicone,silicone,A colour: L_end + db_end,nearest centroid,4
+metal_skin40C_r4,4,metal,metal,A colour: L_end + db_end,nearest centroid,4
+glass_skin40C_r4,4,glass,silicone,A colour: L_end + db_end,nearest centroid,4
+wood_skin40C_r4,4,wood,wood,A colour: L_end + db_end,nearest centroid,4
+metal_skin40C_r1,1,metal,metal,A colour: L_end + db_end,nearest centroid,5
+glass_skin40C_r1,1,glass,glass,A colour: L_end + db_end,nearest centroid,5
+wood_skin40C_r1,1,wood,wood,A colour: L_end + db_end,nearest centroid,5
+silicone_skin40C_r1,1,silicone,glass,A colour: L_end + db_end,nearest centroid,5
+air_skin40C_r1,1,air,air,A colour: L_end + db_end,nearest centroid,5
+glass_skin40C_r2,2,glass,glass,A colour: L_end + db_end,nearest centroid,5
+wood_skin40C_r2,2,wood,wood,A colour: L_end + db_end,nearest centroid,5
+silicone_skin40C_r2,2,silicone,glass,A colour: L_end + db_end,nearest centroid,5
+metal_skin40C_r2,2,metal,metal,A colour: L_end + db_end,nearest centroid,5
+air_skin40C_r2,2,air,air,A colour: L_end + db_end,nearest centroid,5
+wood_skin40C_r3,3,wood,wood,A colour: L_end + db_end,nearest centroid,5
+silicone_skin40C_r3,3,silicone,silicone,A colour: L_end + db_end,nearest centroid,5
+metal_skin40C_r3,3,metal,metal,A colour: L_end + db_end,nearest centroid,5
+glass_skin40C_r3,3,glass,silicone,A colour: L_end + db_end,nearest centroid,5
+air_skin40C_r3,3,air,air,A colour: L_end + db_end,nearest centroid,5
+silicone_skin40C_r4,4,silicone,silicone,A colour: L_end + db_end,nearest centroid,5
+metal_skin40C_r4,4,metal,metal,A colour: L_end + db_end,nearest centroid,5
+glass_skin40C_r4,4,glass,silicone,A colour: L_end + db_end,nearest centroid,5
+wood_skin40C_r4,4,wood,wood,A colour: L_end + db_end,nearest centroid,5
+air_skin40C_r4,4,air,air,A colour: L_end + db_end,nearest centroid,5
+metal_skin40C_r1,1,metal,metal,A colour: L_end + db_end,LDA,4
+glass_skin40C_r1,1,glass,glass,A colour: L_end + db_end,LDA,4
+wood_skin40C_r1,1,wood,wood,A colour: L_end + db_end,LDA,4
+silicone_skin40C_r1,1,silicone,glass,A colour: L_end + db_end,LDA,4
+glass_skin40C_r2,2,glass,glass,A colour: L_end + db_end,LDA,4
+wood_skin40C_r2,2,wood,wood,A colour: L_end + db_end,LDA,4
+silicone_skin40C_r2,2,silicone,glass,A colour: L_end + db_end,LDA,4
+metal_skin40C_r2,2,metal,metal,A colour: L_end + db_end,LDA,4
+wood_skin40C_r3,3,wood,wood,A colour: L_end + db_end,LDA,4
+silicone_skin40C_r3,3,silicone,silicone,A colour: L_end + db_end,LDA,4
+metal_skin40C_r3,3,metal,metal,A colour: L_end + db_end,LDA,4
+glass_skin40C_r3,3,glass,silicone,A colour: L_end + db_end,LDA,4
+silicone_skin40C_r4,4,silicone,silicone,A colour: L_end + db_end,LDA,4
+metal_skin40C_r4,4,metal,metal,A colour: L_end + db_end,LDA,4
+glass_skin40C_r4,4,glass,silicone,A colour: L_end + db_end,LDA,4
+wood_skin40C_r4,4,wood,wood,A colour: L_end + db_end,LDA,4
+metal_skin40C_r1,1,metal,metal,A colour: L_end + db_end,LDA,5
+glass_skin40C_r1,1,glass,glass,A colour: L_end + db_end,LDA,5
+wood_skin40C_r1,1,wood,wood,A colour: L_end + db_end,LDA,5
+silicone_skin40C_r1,1,silicone,glass,A colour: L_end + db_end,LDA,5
+air_skin40C_r1,1,air,air,A colour: L_end + db_end,LDA,5
+glass_skin40C_r2,2,glass,glass,A colour: L_end + db_end,LDA,5
+wood_skin40C_r2,2,wood,wood,A colour: L_end + db_end,LDA,5
+silicone_skin40C_r2,2,silicone,glass,A colour: L_end + db_end,LDA,5
+metal_skin40C_r2,2,metal,metal,A colour: L_end + db_end,LDA,5
+air_skin40C_r2,2,air,air,A colour: L_end + db_end,LDA,5
+wood_skin40C_r3,3,wood,wood,A colour: L_end + db_end,LDA,5
+silicone_skin40C_r3,3,silicone,silicone,A colour: L_end + db_end,LDA,5
+metal_skin40C_r3,3,metal,metal,A colour: L_end + db_end,LDA,5
+glass_skin40C_r3,3,glass,silicone,A colour: L_end + db_end,LDA,5
+air_skin40C_r3,3,air,air,A colour: L_end + db_end,LDA,5
+silicone_skin40C_r4,4,silicone,silicone,A colour: L_end + db_end,LDA,5
+metal_skin40C_r4,4,metal,metal,A colour: L_end + db_end,LDA,5
+glass_skin40C_r4,4,glass,silicone,A colour: L_end + db_end,LDA,5
+wood_skin40C_r4,4,wood,wood,A colour: L_end + db_end,LDA,5
+air_skin40C_r4,4,air,air,A colour: L_end + db_end,LDA,5
+metal_skin40C_r1,1,metal,metal,B temperature: T_end_dark + db_end,nearest centroid,4
+glass_skin40C_r1,1,glass,glass,B temperature: T_end_dark + db_end,nearest centroid,4
+wood_skin40C_r1,1,wood,wood,B temperature: T_end_dark + db_end,nearest centroid,4
+silicone_skin40C_r1,1,silicone,glass,B temperature: T_end_dark + db_end,nearest centroid,4
+glass_skin40C_r2,2,glass,glass,B temperature: T_end_dark + db_end,nearest centroid,4
+wood_skin40C_r2,2,wood,glass,B temperature: T_end_dark + db_end,nearest centroid,4
+silicone_skin40C_r2,2,silicone,silicone,B temperature: T_end_dark + db_end,nearest centroid,4
+metal_skin40C_r2,2,metal,metal,B temperature: T_end_dark + db_end,nearest centroid,4
+wood_skin40C_r3,3,wood,wood,B temperature: T_end_dark + db_end,nearest centroid,4
+silicone_skin40C_r3,3,silicone,silicone,B temperature: T_end_dark + db_end,nearest centroid,4
+metal_skin40C_r3,3,metal,metal,B temperature: T_end_dark + db_end,nearest centroid,4
+glass_skin40C_r3,3,glass,silicone,B temperature: T_end_dark + db_end,nearest centroid,4
+silicone_skin40C_r4,4,silicone,silicone,B temperature: T_end_dark + db_end,nearest centroid,4
+metal_skin40C_r4,4,metal,metal,B temperature: T_end_dark + db_end,nearest centroid,4
+glass_skin40C_r4,4,glass,glass,B temperature: T_end_dark + db_end,nearest centroid,4
+wood_skin40C_r4,4,wood,wood,B temperature: T_end_dark + db_end,nearest centroid,4
+metal_skin40C_r1,1,metal,metal,B temperature: T_end_dark + db_end,nearest centroid,5
+glass_skin40C_r1,1,glass,glass,B temperature: T_end_dark + db_end,nearest centroid,5
+wood_skin40C_r1,1,wood,wood,B temperature: T_end_dark + db_end,nearest centroid,5
+silicone_skin40C_r1,1,silicone,glass,B temperature: T_end_dark + db_end,nearest centroid,5
+air_skin40C_r1,1,air,air,B temperature: T_end_dark + db_end,nearest centroid,5
+glass_skin40C_r2,2,glass,glass,B temperature: T_end_dark + db_end,nearest centroid,5
+wood_skin40C_r2,2,wood,glass,B temperature: T_end_dark + db_end,nearest centroid,5
+silicone_skin40C_r2,2,silicone,silicone,B temperature: T_end_dark + db_end,nearest centroid,5
+metal_skin40C_r2,2,metal,metal,B temperature: T_end_dark + db_end,nearest centroid,5
+air_skin40C_r2,2,air,air,B temperature: T_end_dark + db_end,nearest centroid,5
+wood_skin40C_r3,3,wood,wood,B temperature: T_end_dark + db_end,nearest centroid,5
+silicone_skin40C_r3,3,silicone,silicone,B temperature: T_end_dark + db_end,nearest centroid,5
+metal_skin40C_r3,3,metal,metal,B temperature: T_end_dark + db_end,nearest centroid,5
+glass_skin40C_r3,3,glass,silicone,B temperature: T_end_dark + db_end,nearest centroid,5
+air_skin40C_r3,3,air,air,B temperature: T_end_dark + db_end,nearest centroid,5
+silicone_skin40C_r4,4,silicone,silicone,B temperature: T_end_dark + db_end,nearest centroid,5
+metal_skin40C_r4,4,metal,metal,B temperature: T_end_dark + db_end,nearest centroid,5
+glass_skin40C_r4,4,glass,glass,B temperature: T_end_dark + db_end,nearest centroid,5
+wood_skin40C_r4,4,wood,wood,B temperature: T_end_dark + db_end,nearest centroid,5
+air_skin40C_r4,4,air,air,B temperature: T_end_dark + db_end,nearest centroid,5
+metal_skin40C_r1,1,metal,metal,B temperature: T_end_dark + db_end,LDA,4
+glass_skin40C_r1,1,glass,glass,B temperature: T_end_dark + db_end,LDA,4
+wood_skin40C_r1,1,wood,wood,B temperature: T_end_dark + db_end,LDA,4
+silicone_skin40C_r1,1,silicone,glass,B temperature: T_end_dark + db_end,LDA,4
+glass_skin40C_r2,2,glass,silicone,B temperature: T_end_dark + db_end,LDA,4
+wood_skin40C_r2,2,wood,glass,B temperature: T_end_dark + db_end,LDA,4
+silicone_skin40C_r2,2,silicone,silicone,B temperature: T_end_dark + db_end,LDA,4
+metal_skin40C_r2,2,metal,metal,B temperature: T_end_dark + db_end,LDA,4
+wood_skin40C_r3,3,wood,wood,B temperature: T_end_dark + db_end,LDA,4
+silicone_skin40C_r3,3,silicone,silicone,B temperature: T_end_dark + db_end,LDA,4
+metal_skin40C_r3,3,metal,metal,B temperature: T_end_dark + db_end,LDA,4
+glass_skin40C_r3,3,glass,silicone,B temperature: T_end_dark + db_end,LDA,4
+silicone_skin40C_r4,4,silicone,silicone,B temperature: T_end_dark + db_end,LDA,4
+metal_skin40C_r4,4,metal,metal,B temperature: T_end_dark + db_end,LDA,4
+glass_skin40C_r4,4,glass,glass,B temperature: T_end_dark + db_end,LDA,4
+wood_skin40C_r4,4,wood,wood,B temperature: T_end_dark + db_end,LDA,4
+metal_skin40C_r1,1,metal,metal,B temperature: T_end_dark + db_end,LDA,5
+glass_skin40C_r1,1,glass,glass,B temperature: T_end_dark + db_end,LDA,5
+wood_skin40C_r1,1,wood,wood,B temperature: T_end_dark + db_end,LDA,5
+silicone_skin40C_r1,1,silicone,glass,B temperature: T_end_dark + db_end,LDA,5
+air_skin40C_r1,1,air,air,B temperature: T_end_dark + db_end,LDA,5
+glass_skin40C_r2,2,glass,silicone,B temperature: T_end_dark + db_end,LDA,5
+wood_skin40C_r2,2,wood,glass,B temperature: T_end_dark + db_end,LDA,5
+silicone_skin40C_r2,2,silicone,silicone,B temperature: T_end_dark + db_end,LDA,5
+metal_skin40C_r2,2,metal,metal,B temperature: T_end_dark + db_end,LDA,5
+air_skin40C_r2,2,air,air,B temperature: T_end_dark + db_end,LDA,5
+wood_skin40C_r3,3,wood,wood,B temperature: T_end_dark + db_end,LDA,5
+silicone_skin40C_r3,3,silicone,silicone,B temperature: T_end_dark + db_end,LDA,5
+metal_skin40C_r3,3,metal,metal,B temperature: T_end_dark + db_end,LDA,5
+glass_skin40C_r3,3,glass,silicone,B temperature: T_end_dark + db_end,LDA,5
+air_skin40C_r3,3,air,air,B temperature: T_end_dark + db_end,LDA,5
+silicone_skin40C_r4,4,silicone,silicone,B temperature: T_end_dark + db_end,LDA,5
+metal_skin40C_r4,4,metal,metal,B temperature: T_end_dark + db_end,LDA,5
+glass_skin40C_r4,4,glass,glass,B temperature: T_end_dark + db_end,LDA,5
+wood_skin40C_r4,4,wood,wood,B temperature: T_end_dark + db_end,LDA,5
+air_skin40C_r4,4,air,air,B temperature: T_end_dark + db_end,LDA,5
+metal_skin40C_r1,1,metal,metal,"C colour, 4 features",nearest centroid,4
+glass_skin40C_r1,1,glass,glass,"C colour, 4 features",nearest centroid,4
+wood_skin40C_r1,1,wood,wood,"C colour, 4 features",nearest centroid,4
+silicone_skin40C_r1,1,silicone,glass,"C colour, 4 features",nearest centroid,4
+glass_skin40C_r2,2,glass,glass,"C colour, 4 features",nearest centroid,4
+wood_skin40C_r2,2,wood,wood,"C colour, 4 features",nearest centroid,4
+silicone_skin40C_r2,2,silicone,glass,"C colour, 4 features",nearest centroid,4
+metal_skin40C_r2,2,metal,metal,"C colour, 4 features",nearest centroid,4
+wood_skin40C_r3,3,wood,wood,"C colour, 4 features",nearest centroid,4
+silicone_skin40C_r3,3,silicone,silicone,"C colour, 4 features",nearest centroid,4
+metal_skin40C_r3,3,metal,metal,"C colour, 4 features",nearest centroid,4
+glass_skin40C_r3,3,glass,silicone,"C colour, 4 features",nearest centroid,4
+silicone_skin40C_r4,4,silicone,silicone,"C colour, 4 features",nearest centroid,4
+metal_skin40C_r4,4,metal,metal,"C colour, 4 features",nearest centroid,4
+glass_skin40C_r4,4,glass,glass,"C colour, 4 features",nearest centroid,4
+wood_skin40C_r4,4,wood,silicone,"C colour, 4 features",nearest centroid,4
+metal_skin40C_r1,1,metal,metal,"C colour, 4 features",nearest centroid,5
+glass_skin40C_r1,1,glass,glass,"C colour, 4 features",nearest centroid,5
+wood_skin40C_r1,1,wood,wood,"C colour, 4 features",nearest centroid,5
+silicone_skin40C_r1,1,silicone,glass,"C colour, 4 features",nearest centroid,5
+air_skin40C_r1,1,air,air,"C colour, 4 features",nearest centroid,5
+glass_skin40C_r2,2,glass,glass,"C colour, 4 features",nearest centroid,5
+wood_skin40C_r2,2,wood,wood,"C colour, 4 features",nearest centroid,5
+silicone_skin40C_r2,2,silicone,glass,"C colour, 4 features",nearest centroid,5
+metal_skin40C_r2,2,metal,metal,"C colour, 4 features",nearest centroid,5
+air_skin40C_r2,2,air,air,"C colour, 4 features",nearest centroid,5
+wood_skin40C_r3,3,wood,wood,"C colour, 4 features",nearest centroid,5
+silicone_skin40C_r3,3,silicone,silicone,"C colour, 4 features",nearest centroid,5
+metal_skin40C_r3,3,metal,metal,"C colour, 4 features",nearest centroid,5
+glass_skin40C_r3,3,glass,silicone,"C colour, 4 features",nearest centroid,5
+air_skin40C_r3,3,air,air,"C colour, 4 features",nearest centroid,5
+silicone_skin40C_r4,4,silicone,silicone,"C colour, 4 features",nearest centroid,5
+metal_skin40C_r4,4,metal,metal,"C colour, 4 features",nearest centroid,5
+glass_skin40C_r4,4,glass,glass,"C colour, 4 features",nearest centroid,5
+wood_skin40C_r4,4,wood,silicone,"C colour, 4 features",nearest centroid,5
+air_skin40C_r4,4,air,air,"C colour, 4 features",nearest centroid,5
+metal_skin40C_r1,1,metal,metal,"C colour, 4 features",LDA,4
+glass_skin40C_r1,1,glass,glass,"C colour, 4 features",LDA,4
+wood_skin40C_r1,1,wood,wood,"C colour, 4 features",LDA,4
+silicone_skin40C_r1,1,silicone,glass,"C colour, 4 features",LDA,4
+glass_skin40C_r2,2,glass,glass,"C colour, 4 features",LDA,4
+wood_skin40C_r2,2,wood,wood,"C colour, 4 features",LDA,4
+silicone_skin40C_r2,2,silicone,glass,"C colour, 4 features",LDA,4
+metal_skin40C_r2,2,metal,metal,"C colour, 4 features",LDA,4
+wood_skin40C_r3,3,wood,wood,"C colour, 4 features",LDA,4
+silicone_skin40C_r3,3,silicone,silicone,"C colour, 4 features",LDA,4
+metal_skin40C_r3,3,metal,metal,"C colour, 4 features",LDA,4
+glass_skin40C_r3,3,glass,silicone,"C colour, 4 features",LDA,4
+silicone_skin40C_r4,4,silicone,silicone,"C colour, 4 features",LDA,4
+metal_skin40C_r4,4,metal,metal,"C colour, 4 features",LDA,4
+glass_skin40C_r4,4,glass,glass,"C colour, 4 features",LDA,4
+wood_skin40C_r4,4,wood,wood,"C colour, 4 features",LDA,4
+metal_skin40C_r1,1,metal,metal,"C colour, 4 features",LDA,5
+glass_skin40C_r1,1,glass,glass,"C colour, 4 features",LDA,5
+wood_skin40C_r1,1,wood,wood,"C colour, 4 features",LDA,5
+silicone_skin40C_r1,1,silicone,glass,"C colour, 4 features",LDA,5
+air_skin40C_r1,1,air,air,"C colour, 4 features",LDA,5
+glass_skin40C_r2,2,glass,glass,"C colour, 4 features",LDA,5
+wood_skin40C_r2,2,wood,wood,"C colour, 4 features",LDA,5
+silicone_skin40C_r2,2,silicone,glass,"C colour, 4 features",LDA,5
+metal_skin40C_r2,2,metal,metal,"C colour, 4 features",LDA,5
+air_skin40C_r2,2,air,air,"C colour, 4 features",LDA,5
+wood_skin40C_r3,3,wood,wood,"C colour, 4 features",LDA,5
+silicone_skin40C_r3,3,silicone,silicone,"C colour, 4 features",LDA,5
+metal_skin40C_r3,3,metal,metal,"C colour, 4 features",LDA,5
+glass_skin40C_r3,3,glass,silicone,"C colour, 4 features",LDA,5
+air_skin40C_r3,3,air,air,"C colour, 4 features",LDA,5
+silicone_skin40C_r4,4,silicone,silicone,"C colour, 4 features",LDA,5
+metal_skin40C_r4,4,metal,metal,"C colour, 4 features",LDA,5
+glass_skin40C_r4,4,glass,glass,"C colour, 4 features",LDA,5
+wood_skin40C_r4,4,wood,wood,"C colour, 4 features",LDA,5
+air_skin40C_r4,4,air,air,"C colour, 4 features",LDA,5

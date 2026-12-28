@@ -1,0 +1,13 @@
+piece,angle_deg,file,ref_file,original_name
+p1,0,p1/p1_000deg.jpg,p1/p1_ref.jpg,p1_0º.jpg
+p1,60,p1/p1_060deg.jpg,p1/p1_ref.jpg,p1_60º.jpg
+p1,120,p1/p1_120deg.jpg,p1/p1_ref.jpg,p1_120º.jpg
+p1,180,p1/p1_180deg.jpg,p1/p1_ref.jpg,P1_180º.jpg
+p1,240,p1/p1_240deg.jpg,p1/p1_ref.jpg,p1_240º.jpg
+p1,300,p1/p1_300deg.jpg,p1/p1_ref.jpg,p1_300.jpg
+p2,0,p2/p2_000deg.jpg,p2/p2_ref.jpg,p2_0º.jpg
+p2,60,p2/p2_060deg.jpg,p2/p2_ref.jpg,p2_60º.jpg
+p2,120,p2/p2_120deg.jpg,p2/p2_ref.jpg,p2_120º.jpg
+p2,180,p2/p2_180deg.jpg,p2/p2_ref.jpg,p2_180.jpg
+p2,240,p2/p2_240deg.jpg,p2/p2_ref.jpg,p2_240º.jpg
+p2,300,p2/p2_300deg.jpg,p2/p2_ref.jpg,p2_300º.jpg

@@ -1,0 +1,25 @@
+row,kind,round,material,file,T_material_before,T_skin_before,T_skin_1m30,T_skin_2m30,T_material_1m30,T_material_2m30,note
+1,control,0,metal,reference/metal_control_roomT.mp4,20.9,21.1,,,,,skin NOT heated (pressing control)
+2,control,0,glass,reference/glass_control_roomT.mp4,23.2,21.1,,,,,skin NOT heated (pressing control)
+3,control,0,wood,reference/wood_control_roomT.mp4,21.2,21.2,,,,,skin NOT heated (pressing control)
+4,control,0,silicone,reference/silicone_control_roomT.mp4,20.7,21.0,,,,,skin NOT heated (pressing control)
+5,trial,1,metal,rep1/metal_skin40C_r1.mp4,20.7,40.6,29.4,30.4,22.2,21.6,
+6,trial,1,glass,rep1/glass_skin40C_r1.mp4,20.6,40.1,30.7,30.5,23.9,23.2,
+7,trial,1,wood,rep1/wood_skin40C_r1.mp4,20.1,38.9,31.5,31.0,25.3,22.6,
+8,trial,1,silicone,rep1/silicone_skin40C_r1.mp4,20.4,40.3,30.6,30.9,25.6,23.1,
+9,trial,1,air,rep1/air_skin40C_r1.mp4,,39.5,34.8,33.2,,,no contact
+10,trial,2,glass,rep2/glass_skin40C_r2.mp4,20.0,39.7,30.4,30.6,23.7,23.4,
+11,trial,2,wood,rep2/wood_skin40C_r2.mp4,21.1,40.3,32.9,31.8,26.9,24.3,
+12,trial,2,silicone,rep2/silicone_skin40C_r2.mp4,22.0,40.1,31.0,31.3,25.9,24.8,"sheet says 24,8"
+13,trial,2,metal,rep2/metal_skin40C_r2.mp4,20.4,38.6,27.7,28.9,21.1,20.6,
+14,trial,2,air,rep2/air_skin40C_r2.mp4,,39.6,34.0,32.1,,,no contact
+15,trial,3,wood,rep3/wood_skin40C_r3.mp4,21.3,40.7,31.5,31.8,26.8,23.7,
+16,trial,3,silicone,rep3/silicone_skin40C_r3.mp4,20.8,40.8,30.4,30.8,26.2,24.2,
+17,trial,3,metal,rep3/metal_skin40C_r3.mp4,20.2,39.5,27.7,29.4,21.8,21.3,
+18,trial,3,glass,rep3/glass_skin40C_r3.mp4,19.7,39.7,29.4,30.3,24.3,23.1,
+19,trial,3,air,rep3/air_skin40C_r3.mp4,,39.1,33.2,31.8,,,no contact
+20,trial,4,silicone,rep4/silicone_skin40C_r4.mp4,20.9,39.8,29.7,30.3,26.1,24.6,
+21,trial,4,metal,rep4/metal_skin40C_r4.mp4,20.4,40.8,28.2,29.9,22.3,21.6,
+22,trial,4,glass,rep4/glass_skin40C_r4.mp4,21.3,39.8,31.4,31.3,25.2,24.2,
+23,trial,4,wood,rep4/wood_skin40C_r4.mp4,20.9,40.7,32.0,32.3,28.2,24.4,
+24,trial,4,air,rep4/air_skin40C_r4.mp4,,40.2,33.6,33.7,,,no contact

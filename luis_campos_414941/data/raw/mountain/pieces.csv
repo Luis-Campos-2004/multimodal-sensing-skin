@@ -1,0 +1,7 @@
+piece,where,height_mm,note
+B1,base back-left,,fill with the caliper: base to flat top
+B2,base back-right,,fill with the caliper: base to flat top
+B3,base front-left,,fill with the caliper: base to flat top
+B4,base front-right,,fill with the caliper: base to flat top
+M,middle level,,fill with the caliper: base to flat top
+P,top with the peak,,fill with the caliper: base to the tip

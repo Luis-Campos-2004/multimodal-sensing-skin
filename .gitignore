@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+luis_campos_414941/data/processed/shape_pictures_v2/
+luis_campos_414941/data/processed/shape_pictures_v3/
+luis_campos_414941/output/
+luis_campos_414941/results/**/*.md
+luis_campos_414941/report/*
+!luis_campos_414941/report/make_figures.py
+!luis_campos_414941/report/photos/
+!luis_campos_414941/report/figures/
